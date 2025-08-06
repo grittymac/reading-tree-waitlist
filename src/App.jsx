@@ -19,14 +19,14 @@ function App() {
           {/* Left Side - Text and Form */}
           <div className="flex-1 max-w-lg pl-8 lg:pl-12 xl:pl-16">
             <div className="text-left">
-              <h1 className="text-5xl sm:text-6xl lg:text-7xl font-semibold text-gray-800 mb-6 tracking-tight">
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-800 mb-6 tracking-tight">
                 Reading Tree
               </h1>
               <p className="text-xl sm:text-2xl lg:text-3xl font-medium text-gray-700 mb-6 leading-relaxed">
-                Grow with every page.
+                Grow trees while you read.
               </p>
               <p className="text-lg sm:text-xl text-gray-600 font-normal mb-8 leading-relaxed">
-                Read with friends, track your progress, and watch your digital tree grow as you explore new worlds together.
+                Design your forest, track your progress, join book clubs, and bring your bookshelf to life.
               </p>
               
               {/* Signup Form */}
@@ -79,7 +79,7 @@ function App() {
           </div>
           
           {/* Right Side - Tree Book Stack */}
-          <div className="flex-1 flex justify-end">
+          <div className="fixed right-8 lg:right-12 xl:right-16 top-1/2 transform -translate-y-1/2 z-20">
             <div className="flex flex-col items-end">
               <div className="w-56 sm:w-64 lg:w-72 xl:w-80 h-auto opacity-90 mt-16 lg:mt-24">
                 <img 
@@ -99,7 +99,7 @@ function App() {
         <img 
           src={wlRightBookStack} 
           alt="" 
-          className="w-[50vw] max-w-[36rem] h-auto opacity-100"
+          className="w-[40vw] max-w-[28rem] h-auto opacity-100"
         />
       </div>
       
