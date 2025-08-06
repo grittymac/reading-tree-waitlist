@@ -23,10 +23,17 @@ function App() {
       <div className="relative z-10 min-h-screen w-full flex items-center justify-center px-8 py-8">
         <div className="w-full max-w-7xl flex flex-col sm:flex-row items-center justify-between gap-12">
           
+          {/* Mobile Title - Above Screenshot */}
+          <div className="order-1 sm:hidden text-center w-full">
+            <h1 className="text-5xl font-black text-gray-800 mb-6 tracking-tight font-['Inter']">
+              Reading Tree
+            </h1>
+          </div>
+          
           {/* Left Side - Text and Form */}
           <div className="flex-1 max-w-lg pl-8 lg:pl-12 xl:pl-16 order-2 sm:order-1">
-            <div className="text-left">
-              <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold text-gray-800 mb-6 tracking-tight">
+            <div className="text-center sm:text-left">
+              <h1 className="hidden sm:block text-4xl sm:text-5xl lg:text-7xl font-bold text-gray-800 mb-6 tracking-tight">
                 Reading Tree
               </h1>
               <p className="text-xl sm:text-2xl lg:text-3xl font-medium text-gray-700 mb-6 leading-relaxed">
@@ -37,7 +44,7 @@ function App() {
               </p>
               
               {/* Signup Form */}
-              <div className="w-full max-w-md">
+              <div className="w-full max-w-md mx-auto sm:mx-0">
                 <form
                   action="https://formspree.io/f/mrblqepy"
                   method="POST"
