@@ -2,6 +2,7 @@ import wlBackground from './assets/wl-background-blue_tan.png'
 import wlScreenshot from './assets/wl-screenshot-1.png'
 import wlTreeBookStack from './assets/wl-tree-book-stack.png'
 import wlRightBookStack from './assets/wl-right-book-stack.png'
+import mobileBackground from './assets/abstract-blue-light-gradient-blurred-colorful-gradient-background_558873-58166.avif'
 
 function App() {
   return (
@@ -12,14 +13,20 @@ function App() {
         style={{ backgroundImage: `url(${wlBackground})` }}
       />
       
+      {/* Mobile Background - Overlay for mobile only */}
+      <div 
+        className="fixed inset-0 w-screen h-screen bg-cover bg-center bg-no-repeat sm:hidden"
+        style={{ backgroundImage: `url(${mobileBackground})` }}
+      />
+      
       {/* Content Container */}
       <div className="relative z-10 min-h-screen w-full flex items-center justify-center px-8 py-8">
-        <div className="w-full max-w-7xl flex items-center justify-between gap-12">
+        <div className="w-full max-w-7xl flex flex-col sm:flex-row items-center justify-between gap-12">
           
           {/* Left Side - Text and Form */}
-          <div className="flex-1 max-w-lg pl-8 lg:pl-12 xl:pl-16">
+          <div className="flex-1 max-w-lg pl-8 lg:pl-12 xl:pl-16 order-2 sm:order-1">
             <div className="text-left">
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-800 mb-6 tracking-tight">
+              <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold text-gray-800 mb-6 tracking-tight">
                 Reading Tree
               </h1>
               <p className="text-xl sm:text-2xl lg:text-3xl font-medium text-gray-700 mb-6 leading-relaxed">
@@ -69,7 +76,7 @@ function App() {
           </div>
           
           {/* Center - Phone Screenshot */}
-          <div className="flex-1 flex justify-center pl-12 lg:pl-16 xl:pl-20">
+          <div className="flex-1 flex justify-center pl-8 lg:pl-12 xl:pl-16 order-1 sm:order-2">
             <img 
               src={wlScreenshot} 
               alt="Reading Tree App Screenshot" 
@@ -79,7 +86,7 @@ function App() {
           </div>
           
           {/* Right Side - Tree Book Stack */}
-          <div className="fixed right-8 lg:right-12 xl:right-16 top-1/2 transform -translate-y-1/2 z-20">
+          <div className="hidden sm:block fixed right-8 lg:right-12 xl:right-16 top-1/2 transform -translate-y-1/2 z-20">
             <div className="flex flex-col items-end">
               <div className="w-56 sm:w-64 lg:w-72 xl:w-80 h-auto opacity-90 mt-16 lg:mt-24">
                 <img 
@@ -95,7 +102,7 @@ function App() {
       </div>
       
       {/* Far Right Book Stack - Half visible, half out of view */}
-      <div className="fixed right-[-15%] top-3/4 transform -translate-y-1/2 z-20">
+      <div className="hidden sm:block fixed right-[-15%] top-3/4 transform -translate-y-1/2 z-20">
         <img 
           src={wlRightBookStack} 
           alt="" 
